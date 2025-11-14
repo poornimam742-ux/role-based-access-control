@@ -1,12 +1,6 @@
 # 🔐 Secure Role-Based Access Control (RBAC) Web Portal
 
 
----
-
-## 🚀 Live Demo
-
-- **Frontend (Vercel):** [https://my-rbac-app.vercel.app](https://my-rbac-app.vercel.app/)  
-- **Backend API (Render):** [https://my-rbac-app.onrender.com](https://my-rbac-app.onrender.com)
 
 ---
 
@@ -76,7 +70,6 @@ Built using **MERN stack principles**, it addresses the critical security risk o
 | **Frontend** | React.js, Vite, Tailwind CSS, Lucide React (Icons) |
 | **Backend** | Node.js, Express.js |
 | **Security** | JSON Web Token (JWT), CORS |
-| **Deployment** | Vercel (Client), Render (Server) |
 
 ---
 
