@@ -106,12 +106,8 @@ npm run dev
 ### 👥 Contributors
 | Name           | Roll Number |
 | -------------- | ----------- |
-| Ravi Shankar   | 23BCS11920  |
-| Rishu Kumar    | 23BCS10208  |
-| Ayush Jaswal   | 23BCS11532  |
-| Devesh Rajpoot | 23BCS13411  |
+|    Poornima    | 23BCS13813  |
 
-## Supervisor: Suyash Gupta (T2191)
 
 
 
